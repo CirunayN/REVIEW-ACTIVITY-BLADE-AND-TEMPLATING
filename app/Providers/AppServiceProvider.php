@@ -10,13 +10,13 @@ class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        
+
     }
 
     public function boot(): void
     {
         View::composer('*', function ($view) {
-            $view->with('school', 'Your University');
+            $view->with('school', 'University of Mindanao');
         });
 
         Blade::directive('upper', function ($text) {
